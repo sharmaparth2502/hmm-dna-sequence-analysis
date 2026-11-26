@@ -1,14 +1,16 @@
+
 # HMM DNA Sequence Analysis
 
 A beginner-friendly Python project that demonstrates how a Hidden Markov Model (HMM) can be used to calculate probabilities for short DNA sequences.
 
 ## About the Project
 
-This project uses a simple two-state HMM to analyse DNA sequences.
+This project uses a simple two-state Hidden Markov Model to analyse DNA sequences.
 
 The hidden states are:
-- **C** — Coding region
-- **N** — Non-coding region
+
+- C — Coding region
+- N — Non-coding region
 
 The observed DNA bases are A, C, G and T.
 
@@ -18,7 +20,7 @@ The program calculates the joint probability of each possible hidden-state path,
 
 - Python dictionaries
 - Functions
-- Loops and conditional-free iteration
+- Loops
 - Probability calculations
 - `itertools.product()`
 - Hidden Markov Models
@@ -28,9 +30,9 @@ The program calculates the joint probability of each possible hidden-state path,
 
 The model uses three types of probabilities:
 
-1. **Initial probabilities:** Probability of starting in each hidden state.
-2. **Transition probabilities:** Probability of moving from one hidden state to another.
-3. **Emission probabilities:** Probability of observing a DNA base in a given hidden state.
+1. Initial probabilities: Probability of starting in each hidden state.
+2. Transition probabilities: Probability of moving from one hidden state to another.
+3. Emission probabilities: Probability of observing a DNA base in a given hidden state.
 
 The program evaluates all four possible two-state paths:
 
@@ -39,7 +41,7 @@ The program evaluates all four possible two-state paths:
 - N → C
 - N → N
 
-It then adds their joint probabilities to calculate the total likelihood of the observed sequence.
+It then adds their joint probabilities to calculate the total probability of the observed sequence.
 
 ## Sequences Tested
 
@@ -49,7 +51,7 @@ It then adds their joint probabilities to calculate the total likelihood of the 
 ## Sample Results
 
 | DNA Sequence | Total Probability | Best Path |
-|---|---:|---|
+|---|---|---|
 | A → G | 0.0568 | C → C |
 | T → T | 0.0832 | N → N |
 
@@ -58,7 +60,7 @@ It then adds their joint probabilities to calculate the total likelihood of the 
 1. Install Python 3.
 2. Download or clone this repository.
 3. Open a terminal in the project folder.
-4. Run:
+4. Run the following command:
 
 ```bash
 python programcode.py
@@ -66,8 +68,12 @@ python programcode.py
 
 ## Limitations
 
-This is a small educational example using hypothetical probabilities and sequences of only two bases. It is intended to demonstrate HMM probability calculations, not to perform real-world biological sequence classification.
+This is a small educational example using hypothetical probabilities and DNA sequences of exactly two bases. It demonstrates basic HMM probability calculations and is not intended for real-world biological sequence classification.
 
 ## Learning Outcome
 
 This project helped me practise Python functions, dictionaries, probability calculations, and the basic working of Hidden Markov Models.
+
+## Author
+
+Parth Sharma
